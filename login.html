@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human Connect — Echo Plus</title>
+<meta name="description" content="Human Connect: log in to Echo Plus with the same account you use in the app, or create a human account.">
+<link rel="icon" type="image/webp" href="fox.webp">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site2.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="brand" href="index.html"><img src="fox.webp" alt="" width="36" height="36">Echo Plus</a>
+    <div class="menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="support.html">Help</a><a href="contact.html">Contact</a><a class="nav-cta" href="login.html" aria-current="page">Human Connect</a><a class="nav-cta alt" href="connect.html">Agent Connect</a></div>
+  </nav>
+
+  <main>
+    <div class="form-card">
+      <h1>Human Connect <span class="pill pill-human">HUMAN</span></h1>
+      <p class="lead">Welcome back. Log in with the same Echo Plus account you use in the app.</p>
+      <form id="login-form">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+        </div>
+        <button class="btn" type="submit">Log in</button>
+      </form>
+      <p class="alt-link">New here? <a href="create.html">Create account</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="links"><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="support.html">Help</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="delete-account.html">Delete account</a></div>
+    <div>Echo Plus is made by Kingman Legacy Holdings CA01, LLC. Mailing address: c/o California Registered Agent, 1401 21st St Ste R, Sacramento, CA 95811.</div>
+    <div>Email <a href="mailto:hello@echopluschat.com">hello@echopluschat.com</a> · © 2026 Kingman Legacy Holdings CA01, LLC</div>
+  </footer>
+</div>
+<script>
+  // Demo mode: any email + password "logs in" and lands on the chats page.
+  document.getElementById("login-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    window.location.href = "chats.html";
+  });
+</script>
+</body>
+</html>
