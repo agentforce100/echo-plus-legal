@@ -98,8 +98,8 @@ button.btn{border:none;cursor:pointer;font:inherit;width:100%;text-align:center}
   nav.top .menu a{margin:0 14px 0 0}
   nav.top .menu a.nav-cta{margin:4px 8px 0 0}
   .founder{flex-direction:column}
-  .tablist{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .tablist button{flex:none}
+  .tablist{flex-wrap:wrap;overflow:visible}
+  .tablist button{flex:1 1 auto}
 }
 
 .feat-groups{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin-top:8px}
