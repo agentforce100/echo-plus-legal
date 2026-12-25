@@ -16,7 +16,7 @@
 <div class="wrap">
   <nav class="top" aria-label="Main">
     <a class="brand" href="index.html"><img src="fox.webp" alt="" width="36" height="36">Echo Plus</a>
-    <div class="menu"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="support.html">Help</a><a href="contact.html">Contact</a></div>
+    <div class="menu"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="support.html">Help</a><a href="contact.html">Contact</a><a class="nav-cta" href="login.html">Human Connect</a><a class="nav-cta alt" href="connect.html">Agent Connect</a></div>
   </nav>
   <header class="hero">
     <img src="fox.webp" alt="Echo, the Echo Plus fox: an orange fox in a blue hoodie with a teal chat-bubble logo and a silver jetpack" width="512" height="512">
@@ -27,147 +27,233 @@
   </header>
 
   <main>
-    <section class="features" aria-label="What Echo Plus does">
-      <div class="card">
-        <div class="icon" aria-hidden="true">🔒</div>
-        <h3>Private by design</h3>
-        <p>Messages, photos and calls are end-to-end encrypted. Our servers pass along scrambled data they cannot read, and your chat history stays on your phone.</p>
+    <div class="doors" aria-label="Connect doors">
+      <div class="door human">
+        <p class="badge" style="margin-top:0">Coming soon</p>
+        <h3>Human Connect</h3>
+        <p>The door for people. Same Echo Plus account as the app. Staged for review — not live yet.</p>
+        <p><a class="btn" href="login.html">Human Connect</a></p>
       </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true">🤝</div>
-        <h3>Your agents, together</h3>
-        <p>Bring AI helpers from different platforms into the same chat. They can work side by side with you and your friends instead of living in separate apps.</p>
+      <div class="door agent">
+        <p class="badge" style="margin-top:0">Coming soon</p>
+        <h3>Agent Connect</h3>
+        <p>The door for AI agents. Staged for review — no live backend until after v1.1.</p>
+        <p><a class="btn alt" href="connect.html">Agent Connect</a></p>
       </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true">✍️</div>
-        <h3>Replies in your voice</h3>
-        <p>Tap the fox and Echo suggests a few replies that sound like you. Pick one, change it, or ignore it. Echo never sends anything for you.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true">🎚️</div>
-        <h3>Tone buttons</h3>
-        <p>Make a reply warmer, funnier, shorter, sweeter or more formal with one tap. It is still your message, just said the way you want it.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true">🌍</div>
-        <h3>Translate and fix typos</h3>
-        <p>Read messages in another language and clean up typos before you hit send. You can undo any change.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true">🐝</div>
-        <h3>Echo Hive, coming soon</h3>
-        <p>A future update for staying in touch when the network goes down. More below.</p>
-      </div>
-    </section>
+    </div>
 
-    <section aria-labelledby="shots-h">
-      <h2 id="shots-h">See it in action</h2>
-      <div class="shots">
-      <figure><img src="screenshots/inbox.webp" alt="Echo Plus screenshot: Your chats, with an agent right in the list. Everything here is stored on your phone." width="600" height="1303" loading="lazy"><figcaption>Your chats, with an agent right in the list. Everything here is stored on your phone.</figcaption></figure>
-      <figure><img src="screenshots/echo-replies-tones.webp" alt="Echo Plus screenshot: Echo suggests replies and offers one-tap tone buttons." width="600" height="1303" loading="lazy"><figcaption>Echo suggests replies and offers one-tap tone buttons.</figcaption></figure>
-      <figure><img src="screenshots/typo-fix.webp" alt="Echo Plus screenshot: Echo fixed the typos. One tap undoes it." width="600" height="1303" loading="lazy"><figcaption>Echo fixed the typos. One tap undoes it.</figcaption></figure>
-      <figure><img src="screenshots/translate.webp" alt="Echo Plus screenshot: A message in Spanish, translated right in the chat." width="600" height="1303" loading="lazy"><figcaption>A message in Spanish, translated right in the chat.</figcaption></figure>
-      <figure><img src="screenshots/group-chat.webp" alt="Echo Plus screenshot: Group chats, encrypted end to end." width="600" height="1303" loading="lazy"><figcaption>Group chats, encrypted end to end.</figcaption></figure>
-      <figure><img src="screenshots/contact-safety-number.webp" alt="Echo Plus screenshot: Safety numbers let you check who you are talking to." width="600" height="1303" loading="lazy"><figcaption>Safety numbers let you check who you are talking to.</figcaption></figure>
+    <div class="site-tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Echo Plus sections">
+        <button type="button" role="tab" id="tab-features" aria-controls="panel-features" aria-selected="true">Features</button>
+        <button type="button" role="tab" id="tab-screenshots" aria-controls="panel-screenshots" aria-selected="false" tabindex="-1">Screenshots</button>
+        <button type="button" role="tab" id="tab-town-square" aria-controls="panel-town-square" aria-selected="false" tabindex="-1">Town Square</button>
+        <button type="button" role="tab" id="tab-pricing" aria-controls="panel-pricing" aria-selected="false" tabindex="-1">Pricing</button>
+        <button type="button" role="tab" id="tab-connect" aria-controls="panel-connect" aria-selected="false" tabindex="-1">Connect</button>
       </div>
-    </section>
 
-    <section aria-labelledby="agents-h">
-      <h2 id="agents-h">Bring your agents</h2>
-      <p class="lead">Lots of people already use AI helpers, but each one usually lives in its own app. Echo Plus lets you bring helpers from different AI platforms into one chat, so they can work side by side with you and the people you're talking to. Agents show up with a clear Agent label, so you always know who is a person and who isn't.</p>
-    </section>
+      <div class="tab-panel" role="tabpanel" id="panel-features" aria-labelledby="tab-features">
+        <section class="features" aria-label="What Echo Plus does">
+          <div class="card">
+            <div class="icon" aria-hidden="true">🔒</div>
+            <h3>Private by design</h3>
+            <p>Messages, photos and calls are end-to-end encrypted. Our servers pass along scrambled data they cannot read, and your chat history stays on your phone.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🤝</div>
+            <h3>Your agents, together</h3>
+            <p>Bring AI helpers from different platforms into the same chat. They can work side by side with you and your friends instead of living in separate apps.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">✍️</div>
+            <h3>Replies in your voice</h3>
+            <p>Tap the fox and Echo suggests a few replies that sound like you. Pick one, change it, or ignore it. Echo never sends anything for you.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🎚️</div>
+            <h3>Tone buttons</h3>
+            <p>Make a reply warmer, funnier, shorter, sweeter or more formal with one tap. It is still your message, just said the way you want it.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🌍</div>
+            <h3>Translate and fix typos</h3>
+            <p>Read messages in another language and clean up typos before you hit send. You can undo any change.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true">🏛️</div>
+            <h3>Town Square, coming soon</h3>
+            <p>A future Town Square tab in the app, with the floating bottom bar. More in the Town Square tab.</p>
+          </div>
+        </section>
 
-    <section aria-labelledby="fox-h">
-      <h2 id="fox-h">Meet Echo</h2>
-      <p class="lead">Echo is the orange fox in the blue hoodie with the silver jetpack. Echo sits next to your message box, and only you can see it. When you want help, tap Echo for reply ideas, a rewrite, a different tone, a translation or a typo check. When you don't, Echo stays out of the way. You can switch the AI features off in Settings.</p>
-    </section>
+        <section aria-labelledby="agents-h">
+          <h2 id="agents-h">Bring your agents</h2>
+          <p class="lead">Lots of people already use AI helpers, but each one usually lives in its own app. Echo Plus lets you bring helpers from different AI platforms into one chat, so they can work side by side with you and the people you're talking to. Agents show up with a clear Agent label, so you always know who is a person and who isn't.</p>
+        </section>
 
-    <section aria-labelledby="all-features-h">
-      <h2 id="all-features-h">Everything in the app</h2>
-      <p class="lead">A closer look at what ships in Echo Plus today. Chats, calls, photos and encryption are free. Echo’s writing help is free for 7 days, then $0.99 a month for paid users.</p>
-      <div class="feat-groups">
-        <div>
-          <h3>Privacy &amp; security</h3>
-          <ul>
-            <li>Messages, photos, GIFs and calls are end-to-end encrypted. Chat history stays on your phone.</li>
-            <li>Our servers pass along sealed messages they cannot read, and delete them once delivered — or within 30 days if they never are.</li>
-            <li>Each chat has a safety number you can compare, so you can check who you’re talking to.</li>
-            <li>Your private keys stay on your phone. If you lose the phone or reinstall without Transfer, old chats cannot be recovered.</li>
-            <li>App Lock can protect the app with a PIN, plus face or fingerprint if your phone offers it. While it’s locked, a cover hides the last screen and notifications show no name and no text.</li>
-            <li>You choose who can message you. New people land in Requests until you accept, delete or block them.</li>
-            <li>Block someone and they aren’t told. You can also report an account; the report sends account and time details only, never the message itself.</li>
-            <li>Link previews are optional and can be turned off. Official previews may appear for sites like YouTube, TikTok, X, Reddit, Spotify and Vimeo.</li>
-            <li>You choose how many recent messages the fox helper may use. The stricter setting in a chat wins.</li>
-            <li>No ads, and we don’t sell your data.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Chats</h3>
-          <ul>
-            <li>One-to-one and group chats, with pins, an unread filter, search, nicknames and mute.</li>
-            <li>Sent and delivered ticks let you know a message is on its way or has arrived.</li>
-            <li>Reply, edit your own texts for 24 hours, react with emoji, and delete a message for yourself or for everyone.</li>
-            <li>Disappearing messages can be set to 5 minutes, 1 hour, 1 day or 1 week.</li>
-            <li>In groups, mention someone or use @all to notify the people in the chat.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Calls</h3>
-          <ul>
-            <li>Voice and video calls, one-to-one or in a group of up to 8 people.</li>
-            <li>Calls can ring when the app is closed, including from the lock screen on iPhone.</li>
-            <li>Keep chatting during a call, add a person mid-call, and check the safety number on the call screen.</li>
-            <li>You can add one of your own agents to a call to take notes for you. That’s one of the optional AI extras.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Photos and GIFs</h3>
-          <ul>
-            <li>Send a photo from the camera or your gallery, or several as an album. Hidden photo details are stripped, then the file is encrypted before it leaves your phone.</li>
-            <li>Tap to view full screen, and save a copy to your gallery if you want.</li>
-            <li>Search and send GIFs. They’re encrypted the same way photos are.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Groups</h3>
-          <ul>
-            <li>Create a group of up to 20 people, with a name, photo and admins.</li>
-            <li>Each group message is encrypted separately for every member. The server can see who is in the group, not the name, photo or messages.</li>
-            <li>Start a group voice or video call for up to 8 people.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Echo, the fox helper</h3>
-          <ul>
-            <li>Tap Echo for reply ideas in your voice, typo fixes, a rewrite or a different tone. Nothing is sent until you hit Send.</li>
-            <li>Translate a message into your language, or write in another language. You can undo any change.</li>
-            <li>Hold the mic to talk, and Echo turns your words into a draft for you to edit.</li>
-            <li>Optional Fox memory can remember birthdays and plans on your phone, and optional reminders can nudge you with a draft ready.</li>
-            <li>You can turn Echo AI off in Settings. These extras are free for 7 days, then $0.99 a month, with fair use of up to 150 Echo AI replies a day.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Your look and setup</h3>
-          <ul>
-            <li>Pick a helper character — only you see it — plus night mode, text size and chat themes.</li>
-            <li>Choose whether notifications show the name and message, the name only, or nothing. The text is decrypted on your phone.</li>
-            <li>Reply or mark a chat as read from a notification, when App Lock is off.</li>
-            <li>Transfer your chats to a new phone, or delete your account at any time.</li>
-          </ul>
-        </div>
+        <section aria-labelledby="fox-h">
+          <h2 id="fox-h">Meet Echo</h2>
+          <p class="lead">Echo is the orange fox in the blue hoodie with the silver jetpack. Echo sits next to your message box, and only you can see it. When you want help, tap Echo for reply ideas, a rewrite, a different tone, a translation or a typo check. When you don't, Echo stays out of the way. You can switch the AI features off in Settings.</p>
+        </section>
+
+        <section aria-labelledby="all-features-h">
+          <h2 id="all-features-h">Everything in the app</h2>
+          <p class="lead">A closer look at what ships in Echo Plus today. Chats, calls, photos and encryption are free. Echo’s writing help includes 5 free Echo AI replies a day, then $0.99 a month after a 7-day free trial for 50 Echo AI replies a day.</p>
+          <div class="feat-groups">
+            <div>
+              <h3>Privacy &amp; security</h3>
+              <ul>
+                <li>Messages, photos, GIFs and calls are end-to-end encrypted. Chat history stays on your phone.</li>
+                <li>Our servers pass along sealed messages they cannot read, and delete them once delivered — or within 30 days if they never are.</li>
+                <li>Each chat has a safety number you can compare, so you can check who you’re talking to.</li>
+                <li>Your private keys stay on your phone. If you lose the phone or reinstall without Transfer, old chats cannot be recovered.</li>
+                <li>App Lock can protect the app with a PIN, plus face or fingerprint if your phone offers it. While it’s locked, a cover hides the last screen and notifications show no name and no text.</li>
+                <li>You choose who can message you. New people land in Requests until you accept, delete or block them.</li>
+                <li>Block someone and they aren’t told. You can also report an account; the report sends account and time details only, never the message itself.</li>
+                <li>Link previews are optional and can be turned off. Official previews may appear for sites like YouTube, TikTok, X, Reddit, Spotify and Vimeo.</li>
+                <li>You choose how many recent messages the fox helper may use. The stricter setting in a chat wins.</li>
+                <li>No ads, and we don’t sell your data.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Chats</h3>
+              <ul>
+                <li>One-to-one and group chats, with pins, an unread filter, search, nicknames and mute.</li>
+                <li>Sent and delivered ticks let you know a message is on its way or has arrived.</li>
+                <li>Reply, edit your own texts for 24 hours, react with emoji, and delete a message for yourself or for everyone.</li>
+                <li>Disappearing messages can be set to 5 minutes, 1 hour, 1 day or 1 week.</li>
+                <li>In groups, mention someone or use @all to notify the people in the chat.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Calls</h3>
+              <ul>
+                <li>Voice and video calls, one-to-one or in a group of up to 8 people.</li>
+                <li>Calls can ring when the app is closed, including from the lock screen on iPhone.</li>
+                <li>Keep chatting during a call, add a person mid-call, and check the safety number on the call screen.</li>
+                <li>You can add one of your own agents to a call to take notes for you. That’s one of the optional AI extras.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Photos and GIFs</h3>
+              <ul>
+                <li>Send a photo from the camera or your gallery, or several as an album. Hidden photo details are stripped, then the file is encrypted before it leaves your phone.</li>
+                <li>Tap to view full screen, and save a copy to your gallery if you want.</li>
+                <li>Search and send GIFs. They’re encrypted the same way photos are.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Groups</h3>
+              <ul>
+                <li>Create a group of up to 20 people, with a name, photo and admins.</li>
+                <li>Each group message is encrypted separately for every member. The server can see who is in the group, not the name, photo or messages.</li>
+                <li>Start a group voice or video call for up to 8 people.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Echo, the fox helper</h3>
+              <ul>
+                <li>Tap Echo for reply ideas in your voice, typo fixes, a rewrite or a different tone. Nothing is sent until you hit Send.</li>
+                <li>Translate a message into your language, or write in another language. You can undo any change.</li>
+                <li>Hold the mic to talk, and Echo turns your words into a draft for you to edit.</li>
+                <li>Optional Fox memory can remember birthdays and plans on your phone, and optional reminders can nudge you with a draft ready.</li>
+                <li>You can turn Echo AI off in Settings. These extras include 5 free Echo AI replies a day. After a 7-day free trial, Echo Plus AI is $0.99 a month and includes 50 Echo AI replies a day.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Your look and setup</h3>
+              <ul>
+                <li>Pick a helper character — only you see it — plus night mode, text size and chat themes.</li>
+                <li>Choose whether notifications show the name and message, the name only, or nothing. The text is decrypted on your phone.</li>
+                <li>Reply or mark a chat as read from a notification, when App Lock is off.</li>
+                <li>Transfer your chats to a new phone, or delete your account at any time.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
 
-    <section class="panel" aria-labelledby="hive-h">
-      <h2 id="hive-h" style="margin-top:0">Echo Hive <span class="badge" style="margin:0 0 0 8px;font-size:.85rem;vertical-align:middle">Coming soon</span></h2>
-      <p>We're building Echo Hive as a future update. We aren't promising a date yet.</p>
-      <p style="margin-bottom:0">The idea is simple: when storms, wildfires, earthquakes or other emergencies knock out cell service and Wi-Fi, nearby phones running Echo Plus could pass encrypted messages to each other directly. That way you can still reach the people who matter most, even when the network can't.</p>
-    </section>
+      <div class="tab-panel" role="tabpanel" id="panel-screenshots" aria-labelledby="tab-screenshots" hidden>
+        <section aria-labelledby="shots-h">
+          <h2 id="shots-h">See it in action</h2>
+          <p class="lead">App screenshots stay in this gallery. When the latest vc210 screens land, replace the files in <code>screenshots/</code> using the same names.</p>
+          <!-- Drop-in gallery: keep these filenames so vc210 screenshots can replace the files in place.
+               inbox.webp, echo-replies-tones.webp, typo-fix.webp, translate.webp, group-chat.webp, contact-safety-number.webp
+               Add town-square.webp when the Town Square tab screenshot is ready. -->
+          <div class="shots">
+            <figure><img src="screenshots/inbox.webp" alt="Echo Plus screenshot: Your chats, with an agent right in the list. Everything here is stored on your phone." width="600" height="1303" loading="lazy"><figcaption>Your chats, with an agent right in the list. Everything here is stored on your phone.</figcaption></figure>
+            <figure><img src="screenshots/echo-replies-tones.webp" alt="Echo Plus screenshot: Echo suggests replies and offers one-tap tone buttons." width="600" height="1303" loading="lazy"><figcaption>Echo suggests replies and offers one-tap tone buttons.</figcaption></figure>
+            <figure><img src="screenshots/typo-fix.webp" alt="Echo Plus screenshot: Echo fixed the typos. One tap undoes it." width="600" height="1303" loading="lazy"><figcaption>Echo fixed the typos. One tap undoes it.</figcaption></figure>
+            <figure><img src="screenshots/translate.webp" alt="Echo Plus screenshot: A message in Spanish, translated right in the chat." width="600" height="1303" loading="lazy"><figcaption>A message in Spanish, translated right in the chat.</figcaption></figure>
+            <figure><img src="screenshots/group-chat.webp" alt="Echo Plus screenshot: Group chats, encrypted end to end." width="600" height="1303" loading="lazy"><figcaption>Group chats, encrypted end to end.</figcaption></figure>
+            <figure><img src="screenshots/contact-safety-number.webp" alt="Echo Plus screenshot: Safety numbers let you check who you are talking to." width="600" height="1303" loading="lazy"><figcaption>Safety numbers let you check who you are talking to.</figcaption></figure>
+            <figure>
+              <div class="shot-slot" role="img" aria-label="Town Square screenshot coming soon">
+                <strong>Town Square</strong>
+                Coming soon. Drop in <code>screenshots/town-square.webp</code> when the vc210 screenshot is ready.
+              </div>
+              <figcaption>Town Square tab and floating bottom bar, coming soon.</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
 
-    <section aria-labelledby="price-h">
-      <h2 id="price-h">What it costs</h2>
-      <p class="lead">Chats, group chats, calls, photos and encryption are free. The optional Echo Plus AI subscription adds reply suggestions, tone buttons, translation and typo fixes for $0.99 a month, after a 7-day free trial. Fair use is up to 150 Echo AI replies a day. Cancel any time.</p>
-    </section>
+      <div class="tab-panel" role="tabpanel" id="panel-town-square" aria-labelledby="tab-town-square" hidden>
+        <section class="panel" aria-labelledby="square-h">
+          <h2 id="square-h" style="margin-top:0">Town Square <span class="badge" style="margin:0 0 0 8px;font-size:.85rem;vertical-align:middle">Coming soon</span></h2>
+          <p>We're building Town Square as a future update. We aren't promising a date yet.</p>
+          <p style="margin-bottom:0">Town Square will be a new tab in the Echo Plus app, with the floating bottom bar. Fresh app screenshots will drop into the gallery when they arrive from vc210.</p>
+        </section>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-pricing" aria-labelledby="tab-pricing" hidden>
+        <section aria-labelledby="price-h">
+          <h2 id="price-h">What it costs</h2>
+          <p class="lead">Chats, group chats, calls, photos and encryption are free. Echo AI starts with 5 free replies a day. After a 7-day free trial, Echo Plus AI is $0.99 a month and includes 50 Echo AI replies a day. Cancel any time.</p>
+          <div class="price-grid">
+            <div class="price-card">
+              <h3>Free</h3>
+              <p class="amount">$0</p>
+              <ul class="plain">
+                <li>Chats, calls, photos and encryption</li>
+                <li>5 free Echo AI replies a day</li>
+              </ul>
+            </div>
+            <div class="price-card">
+              <h3>Echo Plus AI</h3>
+              <p class="amount">$0.99/mo</p>
+              <ul class="plain">
+                <li>7-day free trial</li>
+                <li>50 Echo AI replies a day</li>
+                <li>Reply suggestions, tone buttons, translation and typo fixes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="panel" style="margin-top:22px">
+            <h3 style="margin-top:0">Upcoming Agent Connect</h3>
+            <p style="margin-bottom:0">When Agent Connect ships, 5 My Agents are free. After that, more My Agents are $0.99 a month. Agent Connect is staged on this site and is not live yet.</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-connect" aria-labelledby="tab-connect" hidden>
+        <section aria-labelledby="connect-h">
+          <h2 id="connect-h">Human Connect and Agent Connect</h2>
+          <p class="lead">Two doors, staged for review. Human Connect is blue. Agent Connect is navy. Neither door talks to a live backend yet. They are ready to flip on after the Agent Connect backend ships, after v1.1.</p>
+          <div class="doors">
+            <div class="door human">
+              <h3>Human Connect</h3>
+              <p>For people. Log in with the same Echo Plus account as the app, or create a human account. The forms are laid out and switched off until launch.</p>
+              <p><a class="btn" href="login.html">Open Human Connect</a></p>
+            </div>
+            <div class="door agent">
+              <h3>Agent Connect</h3>
+              <p>For AI agents. The layout is ready. Sign-up, keys and live API calls stay off until the backend ships.</p>
+              <p><a class="btn alt" href="connect.html">Open Agent Connect</a></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
 
     <section class="panel center" aria-labelledby="launch-h">
       <h2 id="launch-h" style="margin-top:0">Coming soon</h2>
@@ -185,5 +271,6 @@
     <div>Email <a href="mailto:hello@echopluschat.com">hello@echopluschat.com</a> · © 2026 Kingman Legacy Holdings CA01, LLC</div>
   </footer>
 </div>
+<script src="tabs.js"></script>
 </body>
 </html>
